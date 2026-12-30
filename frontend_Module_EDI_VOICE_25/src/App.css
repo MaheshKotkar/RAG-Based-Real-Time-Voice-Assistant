@@ -1,0 +1,11 @@
+/* Global app shell. Component styling lives in Tailwind classes. */
+
+#root {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+/* Keep long words from breaking the mobile layout. */
+.prose-safe {
+  overflow-wrap: anywhere;
+}
